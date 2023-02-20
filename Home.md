@@ -1,0 +1,1 @@
+En aquesta primera pràctica ens hem inscrit amb el nostre conte de la udg a GitHub, hem creat un nou repositori i un personal acces token per connectar-ho. El personal acces token l'he creat a partir de les passes que ens marcaba l'ajuda de GitHub. Hem seguit les passes del document correctament.
