@@ -1,0 +1,2 @@
+En aquesta segona pràctica he après a com linkejar pàgines de la nostra web, a diferenciar entre píxels i rem's i a utilitzar el grid per centrar els elements de la nostra web. També he après a utilitzar CSS per canviar l'estil dels objectes situats a la nostra web.
+Crec que encara he de millorar perquè no he acabat de posar-ho tot com voldria, encara així crec que el resultat és bastant satisfactori.
